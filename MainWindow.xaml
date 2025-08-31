@@ -29,9 +29,17 @@
                     <RowDefinition/>
                     <RowDefinition/>
                 </Grid.RowDefinitions>
-                <userControls:FormTextBox Grid.Row="0" PlaceHolder="Field1"/>
-                <userControls:FormTextBox Grid.Row="1" PlaceHolder="Field2"/>
-                <Button Grid.Row="2" Width="80" HorizontalAlignment="Center" FontFamily="Segoe UI Light" >Send</Button>
+                <TextBox Name="txtInput" Grid.Row="0" Width="250" Height="35" HorizontalAlignment="Center" Text="{Binding BoundText, UpdateSourceTrigger=PropertyChanged}"/>
+                <TextBlock Name="tbResult" Grid.Row="1" Text="{Binding BoundText}" HorizontalAlignment="Center"/>
+                <Grid Grid.Row="2">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                    </Grid.ColumnDefinitions>
+                    <Button Name="btnSend" Grid.Row="2" Width="100" HorizontalAlignment="Center" Content="Send" Click="btnSend_Click"/>
+                    <Button Grid.Column="1" Name="btnPopup" Grid.Row="2" Width="100" HorizontalAlignment="Center" Content="Open Dialog" Click="btnDialog_Click"/>
+                </Grid>
+                
             </Grid>
             
 
