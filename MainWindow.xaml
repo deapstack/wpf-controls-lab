@@ -31,6 +31,7 @@
                 </Grid.RowDefinitions>
                 <userControls:FormTextBox Grid.Row="0" PlaceHolder="Field1"/>
                 <userControls:FormTextBox Grid.Row="1" PlaceHolder="Field2"/>
+                <Button Grid.Row="2" Width="80" HorizontalAlignment="Center" FontFamily="Segoe UI Light" >Send</Button>
             </Grid>
             
 
